@@ -1,0 +1,17 @@
+Code,From,To,Label,Pixels,Area_ha
+33,Grassland/Cropland,Grassland/Cropland,Grassland/Cropland----Grassland/Cropland,393644,29734.57
+22,Woodland,Woodland,Woodland----Woodland,208309,15734.98
+55,Built-up,Built-up,Built-up----Built-up,36816,2780.96
+35,Grassland/Cropland,Built-up,Grassland/Cropland----Built-up,31931,2411.96
+11,Forest,Forest,Forest----Forest,13375,1010.3
+23,Woodland,Grassland/Cropland,Woodland----Grassland/Cropland,8165,616.76
+21,Woodland,Forest,Woodland----Forest,7124,538.12
+12,Forest,Woodland,Forest----Woodland,6212,469.23
+25,Woodland,Built-up,Woodland----Built-up,3971,299.96
+32,Grassland/Cropland,Woodland,Grassland/Cropland----Woodland,473,35.73
+13,Forest,Grassland/Cropland,Forest----Grassland/Cropland,383,28.93
+44,Water,Water,Water----Water,162,12.24
+34,Grassland/Cropland,Water,Grassland/Cropland----Water,41,3.1
+45,Water,Built-up,Water----Built-up,14,1.06
+15,Forest,Built-up,Forest----Built-up,9,0.68
+43,Water,Grassland/Cropland,Water----Grassland/Cropland,4,0.3
